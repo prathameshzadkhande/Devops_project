@@ -3,7 +3,7 @@ pipeline {
 
     environment {
         APP_SERVER_USER = 'ec2-user'
-        APP_SERVER_IP = '172.31.6.178'
+        APP_SERVER_IP = '172.31.13.160'
         IMAGE_NAME = 'flask-cicd-app'
         CONTAINER_NAME = 'flask-app'
     }
